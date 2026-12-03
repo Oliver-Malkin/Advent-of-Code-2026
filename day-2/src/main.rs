@@ -32,6 +32,5 @@ fn count(numbers: &[i64]) -> i64 {
         .collect();
 
     let total: i64 = diffs.iter().sum::<i64>();
-
     total
 }
